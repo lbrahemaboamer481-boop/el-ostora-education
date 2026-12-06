@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090611">
+  <title>الأسطورة | منصة التعليم</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">أ</span><span>الأسطورة <small>EDUCATION</small></span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
+  <nav id="nav"><a href="#home">الرئيسية</a><a href="#courses">الكورسات</a><a href="#exams">الامتحانات</a><a href="#about">عن المنصة</a></nav>
+  <button class="login-btn" id="loginBtn">دخول الطالب</button>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <span class="eyebrow">منصتك للتفوق الجامعي</span>
+    <h1>اتعلم بذكاء،<br><em>وتفوّق مع الأسطورة</em></h1>
+    <p>شرح مبسط ومنظم في التسجيل الطبي والإحصاء، مع محاضرات واختبارات تساعدك تتابع مستواك خطوة بخطوة.</p>
+    <div class="hero-actions"><a class="primary" href="#courses">استكشف الكورسات</a><a class="secondary" href="#about">اعرف更多</a></div>
+    <div class="stats"><div><b>2</b><span>مسارات تعليمية</span></div><div><b>24/7</b><span>تعلم في أي وقت</span></div><div><b>100%</b><span>تركيز على الفهم</span></div></div>
+  </div>
+  <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="glow-card"><div class="play">▶</div><span>EL OSTORA</span><strong>ابدأ رحلتك<br>نحو التفوق</strong><small>LEARN • PRACTICE • ACHIEVE</small></div><div class="floating f1">✦ تسجيل طبي</div><div class="floating f2">⌁ إحصاء</div></div>
+</section>
+<section class="section" id="courses">
+  <div class="section-head"><div><span class="eyebrow">مسارات التعلم</span><h2>اختار طريقك للنجاح</h2></div><span class="muted">محتوى منظم لطلاب الجامعات</span></div>
+  <div class="course-grid">
+    <article class="course-card"><div class="course-icon purple">✚</div><span class="tag">المسار الأول</span><h3>التسجيل الطبي</h3><p>تعلم أساسيات التسجيل الطبي، المفاهيم، النماذج، والتطبيقات العملية.</p><div class="course-meta"><span>محاضرات مسجلة</span><span>اختبارات</span></div><button class="outline enroll" data-course="التسجيل الطبي">عرض التفاصيل</button></article>
+    <article class="course-card"><div class="course-icon pink">∑</div><span class="tag">المسار الثاني</span><h3>الإحصاء</h3><p>افهم مبادئ الإحصاء خطوة بخطوة مع أمثلة وتدريبات وأسئلة تقييم.</p><div class="course-meta"><span>محاضرات مسجلة</span><span>اختبارات</span></div><button class="outline enroll" data-course="الإحصاء">عرض التفاصيل</button></article>
+    <article class="course-card featured"><div class="course-icon blue">◎</div><span class="tag">تدريب مستمر</span><h3>بنك الأسئلة</h3><p>راجع معلوماتك من خلال أسئلة تدريبية قصيرة مع نتيجة فورية.</p><div class="course-meta"><span>MCQ</span><span>نتيجة فورية</span></div><a class="outline" href="#exams">ابدأ التدريب</a></article>
+  </div>
+</section>
+<section class="section exam-section" id="exams">
+  <div class="section-head"><div><span class="eyebrow">اختبر نفسك</span><h2>اختبار تجريبي سريع</h2></div><span class="muted">نموذج توضيحي قابل للتطوير</span></div>
+  <div class="exam-box"><div class="exam-top"><span>سؤال تدريبي</span><span id="qCount">1 / 3</span></div><h3 id="question">ما الهدف الأساسي من تنظيم البيانات قبل تحليلها؟</h3><div id="answers" class="answers"></div><div class="exam-bottom"><span id="feedback">اختر إجابة للمتابعة</span><button class="primary" id="nextBtn" disabled>السؤال التالي</button></div></div>
+</section>
+<section class="section about" id="about"><div><span class="eyebrow">عن الأسطورة</span><h2>تعليم واضح. متابعة مستمرة. نتيجة أفضل.</h2><p>منصة تعليمية بإشراف مدرس واحد، تجمع المحاضرات والاختبارات ومتابعة تقدم الطلاب في مكان واحد. هذه النسخة واجهة أولية؛ ربط الحسابات وقاعدة البيانات ورفع الفيديوهات والبث المباشر يتم في مرحلة التشغيل الخلفي.</p></div><div class="about-panel"><span>✦</span><strong>خطوتك الجاية تبدأ هنا</strong><small>EL OSTORA EDUCATION</small></div></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">أ</span><span>الأسطورة <small>EDUCATION</small></span></a><span>© 2026 EL OSTORA EDUCATION</span></footer>
+<div class="modal" id="modal" aria-hidden="true"><div class="modal-card"><button class="close" id="closeModal">×</button><span class="eyebrow">بوابة الطالب</span><h2 id="modalTitle">تسجيل دخول الطالب</h2><p>هذه واجهة تجريبية. تسجيل الحسابات الفعلي يحتاج تشغيل الخادم وقاعدة البيانات.</p><label>البريد الإلكتروني<input type="email" placeholder="student@example.com"></label><label>كلمة المرور<input type="password" placeholder="••••••••"></label><button class="primary full" id="demoLogin">متابعة تجريبية</button><small id="loginNote">لا تدخل بياناتك الحقيقية في النسخة التجريبية.</small></div></div>
+<script src="app.js"></script>
+</body></html>
